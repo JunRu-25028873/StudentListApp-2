@@ -1,0 +1,15 @@
+{
+  "name": "student-list-app",
+  "version": "1.0.0",
+  "description": "Student List App",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "ejs": "^6.0.1",
+    "express": "^5.2.1",
+    "mysql2": "^3.22.5"
+  },
+  "license": "ISC"
+}
