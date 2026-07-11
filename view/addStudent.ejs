@@ -24,29 +24,41 @@
             </div>
 
             <div class="card-body">
-                <form action="/addStudent" method="POST">
-                    <div class="mb-3">
-                        <label class="form-label">Name</label>
-                        <input type="text" name="name" class="form-control" required>
-                    </div>
+                <form action="/addStudent" method="POST" enctype="multipart/form-data">
+                    <div class="row justify-content-center">
+                        <div class="col-md-6">
+                            <div class="mb-3 text-center">
+                                <label class="form-label">Student Name</label>
+                                <input type="text" name="name" class="form-control" required>
+                            </div>
 
-                    <div class="mb-3">
-                        <label class="form-label">Date of Birth</label>
-                        <input type="date" name="dob" class="form-control" required>
-                    </div>
+                            <div class="mb-3 text-center">
+                                <label class="form-label">D.o.B</label>
+                                <input type="date" name="dob" class="form-control" required>
+                            </div>
 
-                    <div class="mb-3">
-                        <label class="form-label">Contact</label>
-                        <input type="text" name="contact" class="form-control" required>
-                    </div>
+                            <div class="mb-3 text-center">
+                                <label class="form-label">Contact</label>
+                                <input type="text" name="contact" class="form-control" required>
+                            </div>
 
-                    <div class="mb-3">
-                        <label class="form-label">Image URL</label>
-                        <input type="text" name="image" class="form-control" required>
-                    </div>
+                            <div class="mb-3 text-center">
+                                <label class="form-label">Image URL (optional)</label>
+                                <input type="text" name="image" class="form-control" placeholder="https://example.com/photo.jpg">
+                                <div class="form-text">Enter a full URL or upload a file below. If both are provided, the uploaded file is used.</div>
+                            </div>
 
-                    <button type="submit" class="btn btn-success">Add Student</button>
-                    <a href="/" class="btn btn-secondary ms-2">Back</a>
+                            <div class="mb-3 text-center">
+                                <label class="form-label">Upload Photo</label>
+                                <input type="file" name="photo" class="form-control">
+                            </div>
+
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-primary">Add Student</button>
+                                <a href="/" class="btn btn-link">Back</a>
+                            </div>
+                        </div>
+                    </div>
                 </form>
             </div>
         </div>
